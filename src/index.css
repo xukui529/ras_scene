@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-severe: #ef4444;
+  --color-relatively-severe: #f97316;
+  --color-general: #eab308;
+  --color-normal: #22c55e;
+  --color-stopped: #9ca3af;
+  
+  --color-brand-blue: #0070cc;
+  --color-bg-gray: #f3f4f6;
+}
+
+body {
+  @apply bg-bg-gray text-slate-800 antialiased;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.glass-card {
+  @apply bg-white border border-slate-200 shadow-sm rounded-lg;
+}
+
+.nav-item-active {
+  @apply bg-brand-blue text-white;
+}
+
